@@ -1,0 +1,2 @@
+# Optional: needed only for the two neural network models
+tensorflow>=2.16

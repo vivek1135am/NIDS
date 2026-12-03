@@ -1,0 +1,2 @@
+# Optional: live monitoring. Windows also needs the Npcap driver from https://npcap.com
+scapy>=2.5
